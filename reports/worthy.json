@@ -1,0 +1,2114 @@
+{
+  "site": "https://genset.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/bahan-bakar/",
+      "score": 94
+    },
+    {
+      "url": "/berita/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/4/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/category/jual/",
+      "score": 85
+    },
+    {
+      "url": "/category/jual/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/jual/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/sewa/",
+      "score": 85
+    },
+    {
+      "url": "/category/sewa/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/sewa/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/deutz/",
+      "score": 90
+    },
+    {
+      "url": "/foton/",
+      "score": 90
+    },
+    {
+      "url": "/hargen/",
+      "score": 90
+    },
+    {
+      "url": "/honda/",
+      "score": 90
+    },
+    {
+      "url": "/jual-genset-aceh-barat-daya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-aceh-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-aceh-besar",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-aceh-jaya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-aceh-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-aceh-singkil",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-aceh-tamiang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-aceh-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-aceh-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-aceh-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-aceh-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-agam",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-alor",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-ambon",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-asahan",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-asmat",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-badung",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-balangan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-balikpapan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-banda-aceh",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bandar-lampung",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bandung-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bandung",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-banggai-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-banggai-laut",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-banggai",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bangka-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bangka-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bangka-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bangka",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bangkalan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bangli",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-banjar",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-banjarbaru",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-banjarmasin",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-banjarnegara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bantaeng",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bantul",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-banyuasin",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-banyumas",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-banyuwangi",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-barito-kuala",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-barito-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-barito-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-barito-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-barru",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-batam",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-batang-hari",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-batang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-batu-bara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-batu",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bau-bau",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bekasi",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-belitung-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-belitung",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-belu",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bener-meriah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bengkalis",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bengkayang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bengkulu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bengkulu-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bengkulu-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bengkulu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-berau",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-biak-numfor",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bima",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-binjai",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bintan",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bireuen",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bitung",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-blitar",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-blora",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-boalemo",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bogor",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bojonegoro",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bolaang-mongondow-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bolaang-mongondow-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bolaang-mongondow-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bolaang-mongondow",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bombana",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bondowoso",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bone-bolango",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bone",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bontang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-boven-digoel",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-boyolali",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-brebes",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-bukittinggi",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-buleleng",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bulukumba",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bulungan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-bungo",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-buol",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-buru-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-buru",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-buton-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-buton-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-buton-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-buton",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-ciamis",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-cianjur",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-cilacap",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-cilegon",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-cimahi",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-cirebon",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-dairi",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-deiyai",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-deli-serdang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-demak",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-denpasar",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-depok",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-dharmasraya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-dogiyai",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-dompu",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-donggala",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-dumai",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-empat-lawang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-ende",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-enrekang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-fakfak-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-flores-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-garut",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-gayo-lues",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-gianyar",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-gorontalo-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-gorontalo",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-gowa",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-gresik",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-grobogan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-gunung-kidul",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-gunung-mas",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-gunungsitoli",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-halmahera-barat-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-halmahera-selatan-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-halmahera-tengah-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-halmahera-timur-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-halmahera-utara-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-hulu-sungai-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-hulu-sungai-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-hulu-sungai-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-humbang-hasundutan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-indragiri-hilir",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-indragiri-hulu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-indramayu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-intan-jaya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-jakarta-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-jakarta-pusat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-jakarta-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-jakarta-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-jakarta-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-jambi",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-jayapura",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-jayawijaya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-jember",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-jembrana",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-jeneponto",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-jepara",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-jogja",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-jombang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-kaimana-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kampar",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-kapuas-hulu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kapuas",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-karanganyar",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-karangasem",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-karawang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-karimun",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-karo",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-katingan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kaur",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-kayong-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kebumen",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-kediri",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-keerom",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-kendal",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-kendari",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-kepahiang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-anambas",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-aru",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-mentawai",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-meranti",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-sangihe",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-selayar",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-seribu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-siau-tagulandang-biaro-sitaro",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-sula-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-talaud",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-tanimbar-maluku-tenggara-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kepulauan-yapen",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kerinci",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-ketapang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-klaten",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-klungkung",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kolaka-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kolaka-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kolaka",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-konawe-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-konawe-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-konawe-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-konawe",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-kotabaru",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kotamobagu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kotawaringin-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kotawaringin-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kuantan-singingi",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kubu-raya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kudus",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-kulon-progo",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kuningan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kupang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-kutai-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kutai-kartanegara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-kutai-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-labuhanbatu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-labuhanbatu-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-labuhanbatu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lahat",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-lamandau",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lamongan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lampung-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lampung-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lampung-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lampung-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lampung-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-landak",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-langkat",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-langsa",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-lanny-jaya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lebak",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-lebong",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-lembata",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-lhokseumawe",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lima-puluh-kota",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lingga",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-lombok-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lombok-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lombok-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lombok-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lubuk-linggau",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-lumajang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-luwu-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-luwu-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-luwu",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-madiun",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-magelang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-magetan",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-mahakam-ulu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-majalengka",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-majene",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-makassar",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-malaka",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-malang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-malinau",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-maluku-barat-daya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-maluku-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-maluku-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-mamasa",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-mamberamo-raya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-mamberamo-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-mamuju-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-mamuju",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-manado",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-mandailing-natal",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-manggarai-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-manggarai-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-manggarai",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-manokwari-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-manokwari-selatan-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-mappi",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-maros",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-mataram",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-maybrat-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-medan",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-melawi",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-mempawah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-merangin",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-merauke",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-mesuji",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-metro",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-mimika",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-minahasa-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-minahasa-tenggara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-minahasa-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-minahasa",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-mojokerto",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-morowali-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-morowali",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-muara-enim",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-muaro-jambi",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-muko-muko",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-muna-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-muna",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-murung-raya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-musi-banyuasin",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-musi-rawas-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-musi-rawas",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-nabire",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-nagan-raya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-nagekeo",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-natuna",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-nduga",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-ngada",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-nganjuk",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-ngawi",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-nias-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-nias-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-nias-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-nias",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-nunukan",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-ogan-ilir",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-ogan-komering-ilir",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-ogan-komering-ulu-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-ogan-komering-ulu-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-ogan-komering-ulu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pacitan",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-padang-lawas-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-padang-lawas",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-padang-panjang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-padang-pariaman",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-padang-sidempuan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-padang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-pagar-alam",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pakpak-bharat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-palangka-raya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-palembang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-palopo",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-palu",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-pamekasan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pandeglang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pangandaran",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pangkajene-kepulauan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pangkal-pinang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-paniai",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-parepare",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pariaman",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-parigi-moutong",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pasaman-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pasaman",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-pasangkayu-mamuju-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-paser",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-pasuruan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pati",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-payakumbuh",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pegunungan-arfak-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pegunungan-bintang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pekalongan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pekanbaru",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pelalawan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pemalang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pematang-siantar",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-penajam-paser-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-penukal-abab-lematang-ilir",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pesawaran",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pesisir-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pesisir-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pidie-jaya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pidie",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-pinrang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-pohuwato",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-polewali-mandar",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-ponorogo",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pontianak",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-poso",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-prabumulih",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pringsewu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-probolinggo",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pulang-pisau",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pulau-morotai-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-pulau-taliabu-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-puncak-jaya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-puncak",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-purbalingga",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-purwakarta",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-purworejo",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-raja-ampat-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-rejang-lebong",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-rembang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-rokan-hilir",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-rokan-hulu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-rote-ndao",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sabang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sabu-raijua",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-salatiga",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-samarinda",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sambas",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-samosir",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sampang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sanggau",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sarmi",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sarolangun",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sawah-lunto",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sekadau",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-seluma",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-semarang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-seram-bagian-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-seram-bagian-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-serang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-serdang-bedagai",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-seruyan",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-siak",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sibolga",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sidenreng-rappang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sidoarjo",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sigi",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sijunjung",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sikka",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-simalungun",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-simeulue",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-singkawang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sinjai",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sintang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-situbondo",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sleman",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-solok-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-solok",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-soppeng",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sorong-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sorong-selatan-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sragen",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-subang",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-subulussalam",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sukabumi",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sukamara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sukoharjo",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sumba-barat-daya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sumba-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sumba-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sumba-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sumbawa-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sumbawa",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sumedang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-sumenep",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-sungaipenuh",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-supiori",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-surabaya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-surakarta",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tabalong",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tabanan",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-takalar",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-tambrauw-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tana-tidung",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tana-toraja",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tanah-bumbu",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tanah-datar",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tanah-laut",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tangerang-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tangerang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tanggamus",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tanjung-balai",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tanjung-jabung-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tanjung-jabung-timur",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tanjung-pinang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tapanuli-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tapanuli-tengah",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tapanuli-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tapin",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-tarakan",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-tasikmalaya",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tebing-tinggi",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tebo",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-tegal",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-teluk-bintuni-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-teluk-wondama-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-temanggung",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-ternate-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tidore-kepulauan-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-timor-tengah-selatan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-timor-tengah-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-toba-samosir",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tojo-una-una",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-toli-toli",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tolikara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tomohon",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-toraja-utara",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-trenggalek",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tual",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-tuban",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-tulang-bawang-barat",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tulang-bawang",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-tulungagung",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-wajo",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-wakatobi",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-waropen",
+      "score": 85
+    },
+    {
+      "url": "/jual-genset-way-kanan",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-wonogiri",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-wonosobo",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-yahukimo",
+      "score": 81
+    },
+    {
+      "url": "/jual-genset-yalimo",
+      "score": 85
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 94
+    },
+    {
+      "url": "/krisbow/",
+      "score": 90
+    },
+    {
+      "url": "/lovol/",
+      "score": 90
+    },
+    {
+      "url": "/maxtron/",
+      "score": 90
+    },
+    {
+      "url": "/mitsubishi/",
+      "score": 90
+    },
+    {
+      "url": "/open/",
+      "score": 90
+    },
+    {
+      "url": "/panel-listrik/",
+      "score": 94
+    },
+    {
+      "url": "/perkins/",
+      "score": 90
+    },
+    {
+      "url": "/portable/",
+      "score": 90
+    },
+    {
+      "url": "/privacy-policy/",
+      "score": 91
+    },
+    {
+      "url": "/produk/",
+      "score": 94
+    },
+    {
+      "url": "/servis/",
+      "score": 90
+    },
+    {
+      "url": "/servis/instalasi/",
+      "score": 90
+    },
+    {
+      "url": "/servis/maintenance/",
+      "score": 90
+    },
+    {
+      "url": "/servis/overhaul/",
+      "score": 90
+    },
+    {
+      "url": "/sewa/",
+      "score": 94
+    },
+    {
+      "url": "/silent-box/",
+      "score": 94
+    },
+    {
+      "url": "/silent/",
+      "score": 90
+    },
+    {
+      "url": "/tangki-solar/",
+      "score": 94
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 94
+    },
+    {
+      "url": "/volvo-penta/",
+      "score": 90
+    },
+    {
+      "url": "/yamaha/",
+      "score": 90
+    },
+    {
+      "url": "/yanmar/",
+      "score": 90
+    }
+  ]
+}
